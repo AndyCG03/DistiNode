@@ -1,6 +1,14 @@
-# DistiNode
+<p align="center">
+  <img src="https://raw.githubusercontent.com/AndyCG03/andy_clemente_portfolio/main/public/projects/card-distinode.webp" alt="DistiNode" width="100%">
+</p>
 
-<img src="public/brand/distinode-original.jpg" alt="Logo de DistiNode" width="120">
+<h1 align="center">DistiNode</h1>
+
+<p align="center">Diseña sistemas distribuidos en equipo y míralos funcionar en vivo</p>
+
+<p align="center">
+  <a href="https://web-sistemas-distribuidos.vercel.app"><b>Abrir la app</b></a>
+</p>
 
 App web educativa para diseñar sistemas distribuidos **en equipo** y verlos funcionar **en vivo**.
 Cada petición es un tren que recorre un mapa de metro: Cliente → Balanceador → Servidores → Caché → Base de datos.
@@ -153,3 +161,10 @@ el inicio de sesión, las salas y la colaboración en tiempo real.
 - Crear y unirse se hace con funciones `security definer` que validan la sesión.
 - `/api/liveblocks-auth` comprueba la sesión de Supabase y la membresía antes de firmar el acceso a
   `distinode:<id-de-sala>`; el nombre y color que ven los demás los fija el servidor.
+
+---
+
+<p align="center">
+  <sub>Desarrollado por <a href="https://andyclemente.com"><b>Andy Clemente Gago</b></a><br>
+  <a href="https://andyclemente.com">andyclemente.com</a> · <a href="https://github.com/AndyCG03">GitHub</a> · <a href="https://www.linkedin.com/in/andy-clemente-gago/">LinkedIn</a></sub>
+</p>
