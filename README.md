@@ -7,13 +7,32 @@
 <p align="center">Diseña sistemas distribuidos en equipo y míralos funcionar en vivo</p>
 
 <p align="center">
-  <a href="https://web-sistemas-distribuidos.vercel.app"><b>Abrir la app</b></a>
+  <a href="https://github.com/AndyCG03/DistiNode/releases/latest"><b>Descargar para Windows, Linux y Android</b></a>
 </p>
 
 App web educativa para diseñar sistemas distribuidos **en equipo** y verlos funcionar **en vivo**.
 Cada petición es un tren que recorre un mapa de metro: Cliente → Balanceador → Servidores → Caché → Base de datos.
 
 Identidad visual de la CUJAE. Plan, modelo de datos y sistema de diseño en [`docs/plan.md`](docs/plan.md). Presentación en PDF (identidad y funcionalidades): [`docs/DistiNode-dossier.pdf`](docs/DistiNode-dossier.pdf).
+
+## Capturas
+
+<table>
+<tr>
+<td width="50%"><img src="docs/capturas/inicio.png" alt="Pantalla de inicio de DistiNode" width="100%"></td>
+<td width="50%"><img src="docs/capturas/editor.png" alt="Editor con la plantilla Tienda online" width="100%"></td>
+</tr>
+<tr>
+<td width="50%"><img src="docs/capturas/editor-oscuro.png" alt="Editor en modo oscuro con la plantilla Microservicios" width="100%"></td>
+<td width="50%"><img src="docs/capturas/guia.png" alt="Guía de DistiNode" width="100%"></td>
+</tr>
+</table>
+
+<p align="center">
+  <img src="docs/capturas/inicio-movil.png" alt="Inicio en el móvil" width="30%">
+  <img src="docs/capturas/editor-movil.png" alt="Editor en el móvil" width="30%">
+  <img src="docs/capturas/guia-movil.png" alt="Guía en el móvil" width="30%">
+</p>
 
 ## Qué hace
 
